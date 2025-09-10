@@ -1,0 +1,15 @@
+# --- Dependências principais ---
+rockpool             # SDK para a Xylo (já deve estar no seu ambiente)
+samna
+# --- Manipulação de áudio ---
+soundfile            # leitura de arquivos WAV, FLAC, etc.
+numpy                # base numérica
+scipy                # utilidades de sinal (opcional, mas útil)
+
+# --- Visualização e gráficos ---
+matplotlib           # geração de gráficos
+pandas               # tabela resumo + CSV
+
+# --- Utilidades ---
+notebook             # para rodar em Jupyter
+jupyterlab           # interface moderna do Jupyter
